@@ -2,6 +2,7 @@
 
 
 # Inference Dynamics: Image Classifiers Keep Using Visual Cues After They Are Removed
+> **Code Release:** The codebase is currently being organized and will be progressively released. This repository will be continuously updated.
 
 [![arXiv](https://img.shields.io/badge/arXiv-Paper-b31b1b.svg)](https://arxiv.org/abs/2611.28795)
 
