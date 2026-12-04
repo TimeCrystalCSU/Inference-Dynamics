@@ -1,6 +1,9 @@
 # Inference Dynamics
 
-**Inference Dynamics: Image Classifiers Keep Using Visual Cues After They Are Removed**
+
+# Inference Dynamics: Image Classifiers Keep Using Visual Cues After They Are Removed
+
+[![arXiv](https://img.shields.io/badge/arXiv-Paper-b31b1b.svg)](https://arxiv.org/abs/2611.28795)
 
 [Method](#method) · [Installation](#installation) · [Data](#data-preparation) · [Training](#training) · [Evaluation](#evaluation) · [Inference](#inference)
 
