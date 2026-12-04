@@ -38,8 +38,8 @@ where $c=\arg\max_k z_k(x)$ remains fixed throughout the scan. Stable lock-in be
 The resetability score combines the spread of cue-dependent features with their remaining withdrawability:
 
 $$
-\rho_l=\bigl(1-\operatorname{clip}(L_l,0,1)\bigr)
-\operatorname{clip}(W_l,0,1).
+\rho_l = \bigl(1-\mathrm{clip}(L_l,0,1)\bigr)
+\mathrm{clip}(W_l,0,1).
 $$
 
 For cue-relevant pairs with stable lock-in, the target is the highest-scoring candidate layer strictly before lock-in that meets the minimum reset score. The target is **no-reset** when the actionability conditions are unmet.
