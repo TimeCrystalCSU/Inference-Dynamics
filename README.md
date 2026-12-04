@@ -197,12 +197,16 @@ The report contains aggregate metrics and per-record predictions. Classification
 Accuracy values are reported as percentages. NCR uses Jensen–Shannon distance:
 
 $$
-\operatorname{NCR}(x,q)=
+\mathrm{NCR}(x,q)=
 \frac{d_{\mathrm{JS}}(p_{\mathrm{reset}},p_{\mathrm{ref}})}
-{d_{\mathrm{JS}}(p_{\mathrm{orig}},p_{\mathrm{ref}})},
-\qquad
-d_{\mathrm{JS}}(p,r)=\sqrt{\tfrac12 D_{\mathrm{KL}}(p\Vert m)+\tfrac12 D_{\mathrm{KL}}(r\Vert m)},
-\quad m=\tfrac12(p+r).
+{d_{\mathrm{JS}}(p_{\mathrm{orig}},p_{\mathrm{ref}})}.
+$$
+
+$$
+d_{\mathrm{JS}}(p,r)=
+\sqrt{\frac{1}{2}D_{\mathrm{KL}}(p\Vert m)
++\frac{1}{2}D_{\mathrm{KL}}(r\Vert m)},
+\quad m=\frac{p+r}{2}.
 $$
 
 Here, $p_{\mathrm{orig}}$ and $p_{\mathrm{ref}}$ are the frozen backbone's predictive distributions for the original and cue-removed images. Lower NCR indicates that the reset prediction is closer to the reference relative to the original cue effect. The report includes the valid-pair count and coverage for denominators above the numerical threshold. Metric implementations are provided in [metrics.py](src/inference_dynamics/metrics.py).
